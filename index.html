@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devarakonda Yuvaraj | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP NAVIGATION -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="logo">Devarakonda Yuvaraj</div>
+      <ul class="nav-links">
+        <li><a href="#about">Myself</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="mailto:24eg504e03@anurag.edu.in">
+            Q&amp;A’s
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero reveal">
+    <div class="float-shape s1"></div>
+    <div class="float-shape s2"></div>
+
+    <h1 class="hero-title">
+      I build thoughtful,<br />
+      creative solutions<br />
+      <span>by thinking like an engineer.</span>
+    </h1>
+
+    <p class="hero-subtext">
+      Electronics & Communication Engineering student focused on fundamentals,
+      problem solving, and building reliable systems with code.
+    </p>
+
+    <a href="#projects" class="cta-btn">Explore My Work</a>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section reveal" id="about">
+    <h2 class="section-title">Myself</h2>
+    <p class="section-text">
+      I am a motivated engineering student who believes that
+      <strong>clear thinking and strong fundamentals</strong>
+      are the foundation of good software and systems.
+    </p>
+    <p class="section-text">
+      I enjoy breaking complex problems into simple steps, understanding how
+      systems work internally, and applying that knowledge to build logical,
+      efficient, and meaningful solutions.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section alt reveal" id="skills">
+    <h2 class="section-title">Core Skills</h2>
+    <ul class="skills">
+      <li>C Programming</li>
+      <li>Python Fundamentals</li>
+      <li>HTML & CSS</li>
+      <li>JavaScript Basics</li>
+      <li>Spring Boot</li>
+      <li>Problem Solving</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section reveal" id="projects">
+    <h2 class="section-title">Intellectual Projects</h2>
+
+    <div class="projects">
+      <div class="project-card reveal">
+        <h3>Smart Attendance System (Concept)</h3>
+        <p class="problem">Problem:</p>
+        <p>Manual attendance systems are inefficient and error-prone.</p>
+        <p class="learning">
+          Designed a logic-driven flow focusing on validation, accuracy,
+          and scalability from a real-world perspective.
+        </p>
+      </div>
+
+      <div class="project-card reveal">
+        <h3>Digital Signal Noise Analysis</h3>
+        <p class="problem">Problem:</p>
+        <p>Understanding how quantization affects signal quality.</p>
+        <p class="learning">
+          Studied SQNR and noise behavior to connect theoretical concepts
+          with real communication systems.
+        </p>
+      </div>
+
+      <div class="project-card reveal">
+        <h3>Student Result Processing System (C)</h3>
+        <p class="problem">Problem:</p>
+        <p>Manual result calculation leads to inconsistency.</p>
+        <p class="learning">
+          Built a structured C program with validation, grading logic,
+          and clean output formatting.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section alt reveal" id="contact">
+    <h2 class="section-title">Contact</h2>
+    <p class="section-text">
+      📧 24eg504e03@anurag.edu.in <br />
+      📞 9347250276
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Devarakonda Yuvaraj</p>
+  </footer>
+
+  <!-- SCROLL REVEAL -->
+  <script>
+    const reveals = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    reveals.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
